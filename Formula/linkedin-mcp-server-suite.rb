@@ -2,8 +2,8 @@ class LinkedinMcpServerSuite < Formula
   desc "MCP server giving AI assistants LinkedIn access through your own browser session"
   homepage "https://github.com/rimonhanna/linkedin-mcp-server"
   # Replaced on each release by the bump job with PyPI's hashed sdist URL.
-  url "https://files.pythonhosted.org/packages/a9/b5/ad4dd791d8d7295364dff7218c0f89b3449430b363357b7e8f024147ba44/linkedin_mcp_server_suite-4.37.0.tar.gz"
-  sha256 "554e74a87b2238b2ee6adf271f9cfba7451f28aa8e6ce0ca95165dbc41de0584"
+  url "https://files.pythonhosted.org/packages/c4/b0/4f49491563542719a303deb1a41d5025a4b683bd709696cabc372d3b6ddf/linkedin_mcp_server_suite-4.38.0.tar.gz"
+  sha256 "20a14640010b504728dac08b7c6feb40179ae95717e3857b1405b388c0213ddd"
   license "Apache-2.0"
 
   depends_on "python@3.13"
